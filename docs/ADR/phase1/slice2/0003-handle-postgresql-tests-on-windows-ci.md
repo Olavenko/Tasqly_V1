@@ -74,7 +74,7 @@ We adopted an **environment-aware exclusion strategy** that separates PostgreSQL
 ---
 
 ## References
-- [DatabaseIntegrationFixture.h](../tests/integration/common/DatabaseIntegrationFixture.h)  
-- [ci.yml](../.github/workflows/ci.yml)  
-- [PostgresTaskRepoTest](../tests/integration/domain/repos/test_P1_S2_PostgresTaskRepository.cpp)  
+- [DatabaseIntegrationFixture.h](../../../../tests/integration/common/DatabaseIntegrationFixture.h)  
+- [ci.yml](../../../../.github/workflows/archive/ci.yml)  
+- PostgresTaskRepoTest  
 - Related ADRs: *None (first DB-integration related ADR)*  

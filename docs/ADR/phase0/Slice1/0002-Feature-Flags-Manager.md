@@ -55,5 +55,5 @@ We introduced a new subsystem: **FeatureFlagsManager**.
 ---
 
 ## References
-- [Subsystems Overview (Enhanced)](../../../../Subsystems_EN_Enhanced_ASCII.md)  
-- [Slice 1 Design](../../../../Diagrams-README.md)  
+- Subsystems Overview (Enhanced)  
+- [Slice 1 Design](../../../uml/Diagrams-Readme.md)  

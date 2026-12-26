@@ -77,7 +77,7 @@ Copy code
 ---
 
 ## References
-- [ADR-template.md](../../phase0/ADR-template.md)
+- [ADR-template.md](../../ADR-template.md)
 - [Subsystems_Unified.md](../../../../Development Standards/Subsystems_Unified.md)
-- [P1_DomainError.h](../../../../domain/core/P1_DomainError.h)
-- [P1_DomainResult.h](../../../../domain/core/P1_DomainResult.h)
+- [P1_DomainError.h](../../../../src/domain/core/errors/P1_DomainError.h)
+- [P1_DomainResult.h](../../../../src/domain/core/errors/P1_DomainResult.h)

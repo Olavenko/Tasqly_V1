@@ -111,8 +111,8 @@ Rules enforced in `validateTask()`:
 ---
 
 ## References
-- [ADR-template.md](../../../../docs/ADR-template.md)
-- [Subsystems_Unified.md](../../../../Development%20Standards/Subsystems_Unified.md)
+- [ADR-template.md](../../ADR-template.md)
+- [Subsystems_Unified.md](../../../../Subsystems_Unified.md)
 - [C++_Standards_Combined.md](../../../../Development%20Standards/Standards/C++_Standards_Combined.md)
 - [FilePolicy.md](../../../../Development%20Standards/Policies/FilePolicy.md)
 - [Project_Quality_Policy.md](../../../../Development%20Standards/Project_Quality_Policy.md)
