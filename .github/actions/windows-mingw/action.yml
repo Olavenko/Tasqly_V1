@@ -60,16 +60,17 @@ runs:
     - name: Setup MSYS2
       uses: msys2/setup-msys2@v2
       with:
+        msystem: UCRT64
         update: true
         install: >-
           base-devel
-          mingw-w64-x86_64-gcc
-          mingw-w64-x86_64-cmake
-          mingw-w64-x86_64-ninja
-          mingw-w64-x86_64-qt6-base
-          mingw-w64-x86_64-qt6-declarative
-          mingw-w64-x86_64-qt6-shadertools
-          mingw-w64-x86_64-postgresql
+          mingw-w64-ucrt-x86_64-gcc
+          mingw-w64-ucrt-x86_64-cmake
+          mingw-w64-ucrt-x86_64-ninja
+          mingw-w64-ucrt-x86_64-qt6-base
+          mingw-w64-ucrt-x86_64-qt6-declarative
+          mingw-w64-ucrt-x86_64-qt6-shadertools
+          mingw-w64-ucrt-x86_64-postgresql
 
     # ---------------------------------------
     # 5) Configure Debug (MinGW)
@@ -77,8 +78,8 @@ runs:
     - name: Configure Debug (MinGW)
       shell: msys2 {0}
       run: |
-        export PATH="/mingw64/bin:$PATH"
-        echo "QT_PREFIX=/mingw64" >> $GITHUB_ENV
+        export PATH="/ucrt64/bin:$PATH"
+        echo "QT_PREFIX=/ucrt64" >> $GITHUB_ENV
         cmake --preset=mingw-debug -DTASQLY_TEST_PHASE=Phase1
 
     # ---------------------------------------
@@ -94,5 +95,5 @@ runs:
     - name: Run Tests (MinGW Debug)
       shell: msys2 {0}
       run: |
-        export PATH="/mingw64/bin:$PATH"
+        export PATH="/ucrt64/bin:$PATH"
         ctest --preset=test-mingw-debug --output-on-failure

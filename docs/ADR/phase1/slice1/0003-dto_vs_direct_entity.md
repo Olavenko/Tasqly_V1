@@ -108,9 +108,9 @@ struct TaskMapper {
 ---
 
 ## References
-- [ADR 0001 — Task Entity & Contracts](./0001-task-entity-contracts.md)
-- [ADR-template.md](../../../../docs/ADR-template.md)
-- [Subsystems_Unified.md](../../../../Development%20Standards/Subsystems_Unified.md)
+- [ADR 0001 — Task Entity & Contracts](0002-task_entity_contracts.md)
+- [ADR-template.md](../../ADR-template.md)
+- [Subsystems_Unified.md](../../../../Subsystems_Unified.md)
 - [C++_Standards_Combined.md](../../../../Development%20Standards/Standards/C++_Standards_Combined.md)
 - [FilePolicy.md](../../../../Development%20Standards/Policies/FilePolicy.md)
 - [Project_Quality_Policy.md](../../../../Development%20Standards/Project_Quality_Policy.md)

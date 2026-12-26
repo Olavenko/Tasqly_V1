@@ -29,9 +29,9 @@ Mandatory rules for project compliance.
 - [BuildPolicy.md](Policies/BuildPolicy.md)  
 - [FilePolicy.md](Policies/FilePolicy.md)  
 - [QmlPolicy.md](Policies/QmlPolicy.md)  
-- [phase0x_quality_policies.md](Policies/phase0x_quality_policies.md)  
+- [phase0x_quality_policies.md](Policies/phase0x_quality_policies_ordered.md)  
 - [phase0x_quality_policies_ordered.md](Policies/phase0x_quality_policies_ordered.md)  
-- [phase_x_quality_performance_template.md](Policies/phase_x_quality_performance_template.md)  — Quality & Performance validation template applied after each Phase.
+- [phase_x_quality_performance_template.md](phase_x_quality_performance_template.md)  — Quality & Performance validation template applied after each Phase.
 
 ---
 
@@ -47,7 +47,7 @@ Comprehensive guides combining templates, best practices, and policies.
 ## 🔹 4. Quality
 Core policies and thresholds for testing, coverage, security, and CI/CD.
 
-- [PROJECT_QUALITY_POLICY.md](Project_Qiality_Policy.md)  
+- [PROJECT_QUALITY_POLICY.md](Project_Quality_Policy.md)  
 
 ---
 
@@ -55,6 +55,6 @@ Core policies and thresholds for testing, coverage, security, and CI/CD.
 General references for onboarding and test overview.
 
 - [README.md](../README.md)  
-- [TESTING.md](../TESTING.md)  
+- [TESTING.md](TESTING.md)  
 
 ---

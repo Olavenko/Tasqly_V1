@@ -46,9 +46,8 @@ protected:
     const std::string host = "localhost";
     const std::string port = "5432";
     const std::string user = "postgres";
-    const std::string pass = "themyth2060";
-    return "host=" + host + " port=" + port + " dbname=" + dbName + " user=" + user
-           + " password=" + pass;
+    // libpq reads the password from the PGPASSWORD environment variable.
+    return "host=" + host + " port=" + port + " dbname=" + dbName + " user=" + user;
   }
 
   static std::string adminConnectionString() { return buildConnectionString("postgres"); }

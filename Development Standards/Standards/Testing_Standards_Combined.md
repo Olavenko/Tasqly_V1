@@ -10,7 +10,7 @@ All tests are part of the **Definition of Done**: no feature or bugfix is comple
 - All new features must include at least one test.  
 - All tests must run automatically in CI.  
 - No merge is allowed if any test fails.  
-- Coverage thresholds must be respected as defined in [PROJECT_QUALITY_POLICY.md](../PROJECT_QUALITY_POLICY.md).  
+- Coverage thresholds must be respected as defined in [PROJECT_QUALITY_POLICY.md](../Project_Quality_Policy.md).  
 - Every bugfix must add a regression test to prevent recurrence.  
 
 ---
@@ -112,9 +112,9 @@ BENCHMARK(BM_StringCreation);
 **Rule:** No merge is allowed if there are non-suppressed violations.  
 
 Config files:  
-- [.clang-format](../.clang-format)  
-- [.clang-tidy](../.clang-tidy)  
-- [cppcheck-suppressions.txt](../cppcheck-suppressions.txt)  
+- [.clang-format](../../.clang-format)  
+- [.clang-tidy](../../.clang-tidy)  
+- [cppcheck-suppressions.txt](../../cppcheck-suppressions.txt)  
 
 ---
 
@@ -146,6 +146,6 @@ Config files:
 - Remove obsolete tests and update snapshot tests.  
 - Keep regression tests for all fixed bugs.  
 - References:  
-  - [PROJECT_QUALITY_POLICY.md](../PROJECT_QUALITY_POLICY.md)  
+  - [PROJECT_QUALITY_POLICY.md](../Project_Quality_Policy.md)  
 
 ---

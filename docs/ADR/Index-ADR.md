@@ -78,10 +78,10 @@ Each ADR documents a significant architectural or tooling decision.
 | 0002 | PostgreSQL Connection Policy and Fallback to InMemory        | Draft  | 2025-10-23    | [0002](phase1/slice2/0002-db_connection_and_fallback.md)                                    |
 | 0003 | handle-postgresql-tests-on-windows-ci                        | Draft  | 2025-11-03    | [0003](phase1/slice2/0003-handle-postgresql-tests-on-windows-ci.md)                         |
 | 0004 | Conditional-Skip-For-PostgreSQL-Integration-Tests-On-Windows | Draft  | 2025-11-06    | [0004](phase1/slice2/0004-Conditional-Skip-For-PostgreSQL-Integration-Tests-On-Windows.md)  |
-| 0005 | Conditional `final` Class for Testing Builds                 | Draft  | 2025-11-12    | [0005](phase1/slice2/0005-Conditional `final` Class for Testing Builds.md)                  |
-| 0006 | testing-access-limitation-in-postgrestaskrepository          | Draft  | 2025-11-12    | [0006](phase1/slice2/0006 — Testing Access Limitation in `P1_S2_PostgresTaskRepository`.md) |
-| 0007 | dependency-injection-for-db-access                           | Draft  | 2025-11-12    | [0007](phase1/slice2/0007 dependency-injection-for-db-access.md)                            |
-| 0025 | db-abstraction-layer-and-repo-refactor                       | Draft  | 2025-11-15    | [0025](phase1/slice2/0008 db-abstraction-layer-and-repo-refactor.md)                        |
+| 0005 | Conditional `final` Class for Testing Builds                 | Draft  | 2025-11-12    | [0005](phase1/slice2/0005-Conditional%20%60final%60%20Class%20for%20Testing%20Builds.md)                  |
+| 0006 | testing-access-limitation-in-postgrestaskrepository          | Draft  | 2025-11-12    | [0006](phase1/slice2/0006%20%E2%80%94%20Testing%20Access%20Limitation%20in%20%60P1_S2_PostgresTaskRepository%60.md) |
+| 0007 | dependency-injection-for-db-access                           | Draft  | 2025-11-12    | [0007](phase1/slice2/0007%20dependency-injection-for-db-access.md)                            |
+| 0025 | db-abstraction-layer-and-repo-refactor                       | Draft  | 2025-11-15    | [0025](phase1/slice2/0008%20db-abstraction-layer-and-repo-refactor.md)                        |
 
 ---
 

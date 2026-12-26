@@ -269,7 +269,7 @@ TestCase {
 ---
 
 ## 🔗 References
-- [PROJECT_QUALITY_POLICY.md](../PROJECT_QUALITY_POLICY.md)  
+- [PROJECT_QUALITY_POLICY.md](../Project_Quality_Policy.md)  
 
 ---
 

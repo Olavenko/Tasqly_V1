@@ -365,7 +365,7 @@ TEST(P1_S2_TaskRepositoryFactoryTest, CurrentModePostgreSQL)
   settings.set("DB_PORT", "5432");
   settings.set("DB_NAME", "tasqly_test");
   settings.set("DB_USER", "postgres");
-  settings.set("DB_PASS", "themyth2060");
+  settings.set("DB_PASS", "test_pass");
   settings.set("features.db.fallback_inmemory", "true");
   
   auto& factory = P1_S2_TaskRepositoryFactory::instance();

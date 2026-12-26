@@ -97,8 +97,8 @@ We sacrifice minor simplicity for major long-term testability, maintainability, 
 ---
 
 ## References
-- [ADR 0006 — Testing Access Limitation in PostgresTaskRepository](0006-testing-access-limitation-in-postgrestaskrepository.md)  
-- [Project_Quality_Policy.md](../Project_Quality_Policy.md)  
-- [Subsystems_Unified.md](../Subsystems_Unified.md)  
-- [Testing_Standards_Combined.md](../Testing_Standards_Combined.md)  
-- [BuildPolicy.md](../BuildPolicy.md)  
+- [ADR 0006 — Testing Access Limitation in PostgresTaskRepository](0006%20%E2%80%94%20Testing%20Access%20Limitation%20in%20%60P1_S2_PostgresTaskRepository%60.md)  
+- [Project_Quality_Policy.md](../../../../Development%20Standards/Project_Quality_Policy.md)  
+- [Subsystems_Unified.md](../../../../Subsystems_Unified.md)  
+- [Testing_Standards_Combined.md](../../../../Development%20Standards/Standards/Testing_Standards_Combined.md)  
+- [BuildPolicy.md](../../../../Development%20Standards/Policies/BuildPolicy.md)  

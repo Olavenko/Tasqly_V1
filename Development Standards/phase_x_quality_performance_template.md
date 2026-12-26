@@ -125,8 +125,8 @@ The purpose of this extra phase is to ensure that the code is not only functiona
 ---
 
 ## 📚 References
-- [TESTING.md](../../TESTING.md)  
-- [BuildPolicy.md](BuildPolicy.md)  
-- [phase0_quality_extensions_template.md](../Templates/phase0_quality_extensions_template.md)  
-- [PhaseX_PerformanceValidation_Template.md](../Templates/PhaseX_PerformanceValidation_Template.md)  
+- [TESTING.md](TESTING.md)  
+- [BuildPolicy.md](Policies/BuildPolicy.md)  
+- phase0_quality_extensions_template.md  
+- PhaseX_PerformanceValidation_Template.md  
 
