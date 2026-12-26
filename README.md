@@ -68,7 +68,7 @@ The codebase follows a layered architecture:
 ### Build & Run
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/Tasqly_V1.git
+git clone https://github.com/Olavenko/Tasqly_V1.git
 cd Tasqly_V1
 
 # Configure and build (Linux example)
@@ -229,9 +229,9 @@ Contributions are welcome! Please follow these steps:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-Please make sure to update tests as appropriate and follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+Please make sure to update tests as appropriate.
 
-##  Project Structure
+## 📦 Project Structure
 
 ```
 Tasqly_V1/
