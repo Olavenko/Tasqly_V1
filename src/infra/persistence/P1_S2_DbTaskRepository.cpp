@@ -11,6 +11,7 @@
 #include "infra/runtime/P1_Error.h"
 #include "infra/runtime/P1_S2_Result.h"
 #include <cstring>
+#include <iomanip>
 
 // ------------------------------------------------------------
 // 🔧 FIX: aliases from correct namespace
